@@ -11,7 +11,7 @@ import SwiftUI
 struct PraxsoAssignmentApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            InsightsView()
         }
     }
 }
